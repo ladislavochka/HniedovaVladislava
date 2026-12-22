@@ -1,0 +1,480 @@
+{% extends 'portfolio/base.html' %}
+{% load static %}
+
+{% block title %}Vladyslava Hniedova | AI & Python Portfolio{% endblock %}
+
+{% block content %}
+<div class="portfolio-page">
+
+    <section class="hero">
+        <div class="hero-info">
+            <div class="availability">
+                <span class="pulse"></span>
+                GENAI &amp; DATA ENGINEER · UKRAINE (REMOTE / HYBRID)
+            </div>
+
+            <p class="hero-small">HELLO, WORLD! I'M</p>
+
+            <h1>Vladyslava<br>
+                <span class="gradient-text">Hniedova.</span>
+            </h1>
+
+            <p class="hero-description">
+                Python Engineer (6 yrs), AI Supervisor &amp; Cybersecurity graduate (125).
+                Building data analytics pipelines, backend APIs, and AI assistant workflows.
+            </p>
+
+            <div class="hero-actions">
+                <a href="{% url 'projects' %}" class="neon-button">
+                    View Projects <span>↗</span>
+                </a>
+
+                <a href="https://t.me/ladislavochka" class="text-button">
+                    Get in touch →
+                </a>
+            </div>
+
+            <div class="hero-social">
+                <span>PYTHON</span>
+                <span class="separator">/</span>
+                <span>SQL &amp; DATA</span>
+                <span class="separator">/</span>
+                <span>GENAI</span>
+                <span class="separator">/</span>
+                <span>SECURITY</span>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="profile-photo">
+                <img src="{% static 'images/face.JPEG' %}" alt="Vladyslava Hniedova">
+            </div>
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <div class="developer-card">
+                <div class="terminal-top">
+                    <div class="terminal-dots">
+                        <i></i><i></i><i></i>
+                    </div>
+                    <span>vladyslava.py</span>
+                    <span>●</span>
+                </div>
+
+                <div class="terminal-code">
+                    <p><span class="line">01</span> <span class="purple">class</span> GenAIEngineer:</p>
+                    <p><span class="line">02</span> &nbsp; name = <span class="green">"Vladyslava Hniedova"</span></p>
+                    <p><span class="line">03</span> &nbsp; age, location = <span class="purple">22</span>, <span class="green">"Odesa, Ukraine"</span></p>
+                    <p><span class="line">04</span> &nbsp; python_exp = <span class="green">"6 yrs (3 yrs teaching)"</span></p>
+                    <p><span class="line">05</span> &nbsp; ai_stack = [</p>
+                    <p><span class="line">06</span> &nbsp; &nbsp; <span class="green">"LangGraph / LangChain"</span>,</p>
+                    <p><span class="line">07</span> &nbsp; &nbsp; <span class="green">"RAG / Elasticsearch"</span>,</p>
+                    <p><span class="line">08</span> &nbsp; &nbsp; <span class="green">"Vertex AI / BigQuery"</span>,</p>
+                    <p><span class="line">09</span> &nbsp; &nbsp; <span class="green">"Dify / Make.ai / MCP"</span></p>
+                    <p><span class="line">10</span> &nbsp; ]</p>
+                    <p><span class="line">11</span> &nbsp; education = <span class="green">"Odesa Polytechnic - Cybersecurity"</span></p>
+                    <p><span class="line">12</span> &nbsp; status = <span class="green">"Open to Remote &amp; Hybrid"</span></p>
+                    <p><span class="line">13</span> &nbsp; telegram = <span class="green">"@ladislavochka"</span></p>
+                    <p><span class="line">14</span> &nbsp; number = <span class="green">"+38 099 786 5155"</span></p>
+
+                </div>
+
+                <div class="terminal-footer">
+                    <span>● SYSTEM ONLINE</span>
+                    <span>v2.0.0</span>
+                </div>
+            </div>
+
+            <div class="floating-tag tag-top">
+                <span>✳</span> AI Supervisor
+            </div>
+
+            <div class="floating-tag tag-bottom">
+                <span>⌘</span> Cybersecurity 125
+            </div>
+        </div>
+    </section>
+
+    <div class="ticker">
+        <div class="ticker-track">
+            <span>PYTHON</span> ✳
+            <span>GENERATIVE AI</span> ✳
+            <span>DATA SCIENCE</span> ✳
+            <span>FASTAPI &amp; DJANGO</span> ✳
+            <span>POSTGRESQL</span> ✳
+            <span>CYBERSECURITY 125</span> ✳
+            <span>PYTHON</span> ✳
+            <span>GENERATIVE AI</span> ✳
+        </div>
+    </div>
+
+    <section class="portfolio-section">
+        <div class="section-top">
+            <div>
+                <span class="section-label">01 / PROFILE &amp; EDUCATION</span>
+                <h2>About <span class="gradient-text">me.</span></h2>
+            </div>
+            <div class="section-symbol">✳</div>
+        </div>
+
+        <div class="about-panel">
+            <div class="about-number">01</div>
+            <div>
+                <h3>6 Years in Python · 3 Years Teaching · 1.5 Years AI Supervisor</h3>
+                <p>
+                    Graduated from <strong>Odesa Polytechnic National University</strong> (Specialty 125: Cybersecurity).
+                    At <strong>Logika Programming School</strong>, I spend 3 years teaching advanced Python
+                    (<code>pandas</code>, <code>scikit-learn</code>, <code>matplotlib</code>, <code>FastAPI</code>,
+                    <code>SQLAlchemy</code>, <code>Pydantic</code>, <code>Django</code>, <code>PostgreSQL</code>, <code>SQLite</code>)
+                    and 1.5 years supervising AI programs. Outside teaching, I deliver database analytics projects
+                    and build AI assistant workflows using <strong>Dify</strong> and <strong>Make.ai</strong>.
+                </p>
+            </div>
+            <div class="about-decoration">V.</div>
+        </div>
+    </section>
+
+    <section class="portfolio-section">
+        <div class="section-top">
+            <div>
+                <span class="section-label">02 / CORE COMPETENCIES</span>
+                <h2>My <span class="gradient-text">skills.</span></h2>
+            </div>
+            <span class="side-note">Hover over a card ↘</span>
+        </div>
+
+        <div class="flip-grid">
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-purple">
+                        <span class="card-index">SKILL_01</span>
+                        <div class="big-symbol">AI</div>
+                        <h3>GenAI &amp; Automation</h3>
+                        <p>Dify · Make.ai · Prompting</p>
+                        <span class="flip-hint">HOVER ↗</span>
+                    </div>
+                    <div class="flip-back">
+                        <span class="card-index">01 / AI</span>
+                        <h3>AI Assistants</h3>
+                        <p>
+                            Building structured AI assistants, workflow automation,
+                            prompt design, and output evaluation.
+                        </p>
+                        <div class="mini-tags">
+                            <span>Dify</span>
+                            <span>Make.ai</span>
+                            <span>LLMs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-blue">
+                        <span class="card-index">SKILL_02</span>
+                        <div class="big-symbol">Py</div>
+                        <h3>Data &amp; Backend</h3>
+                        <p>Python · SQL · FastAPI · Django</p>
+                        <span class="flip-hint">HOVER ↗</span>
+                    </div>
+                    <div class="flip-back">
+                        <span class="card-index">02 / DATA</span>
+                        <h3>Analytics &amp; APIs</h3>
+                        <p>
+                            Database analysis, ML prototyping, and scalable REST APIs
+                            with clean validation and ORM layers.
+                        </p>
+                        <div class="mini-tags">
+                            <span>pandas</span>
+                            <span>sklearn</span>
+                            <span>PostgreSQL</span>
+                            <span>FastAPI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-pink">
+                        <span class="card-index">SKILL_03</span>
+                        <div class="big-symbol">⌘</div>
+                        <h3>Cybersecurity</h3>
+                        <p>Specialty 125 · Odesa Poly</p>
+                        <span class="flip-hint">HOVER ↗</span>
+                    </div>
+                    <div class="flip-back">
+                        <span class="card-index">03 / SECURITY</span>
+                        <h3>Data Governance</h3>
+                        <p>
+                            AES-256 encryption, RSA digital signatures, steganography,
+                            access control, and secure data pipelines.
+                        </p>
+                        <div class="mini-tags">
+                            <span>AES-256</span>
+                            <span>RSA</span>
+                            <span>Governance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-top">
+            <div>
+                <h2>Technical <span class="gradient-text">skills.</span></h2>
+            </div>
+        </div>
+
+        <div class="flip-grid">
+
+            <!-- CARD 1: GENAI & AGENTIC AI -->
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-purple">
+                        <span class="card-index">SKILL_01</span>
+                        <div class="big-symbol">AI</div>
+                        <h3>Generative &amp; Agentic AI</h3>
+                        <p>LangGraph · Gemini · Claude · MCP</p>
+                    </div>
+                    <div class="flip-back">
+                        <h3>Agentic Workflows</h3>
+                        <p>
+                            Stateful LangGraph agents, checkpointing, human-in-the-loop,
+                            conditional routing, prompt optimization, NL-to-SQL, AI evaluation,
+                            and Responsible AI guardrails.
+                        </p>
+                        <div class="mini-tags">
+                            <span>Gemini (Vertex AI)</span>
+                            <span>Claude</span>
+                            <span>OpenAI / Azure</span>
+                            <span>Llama / Mistral</span>
+                            <span>LangGraph</span>
+                            <span>LangChain</span>
+                            <span>CrewAI / AutoGen</span>
+                            <span>Semantic Kernel</span>
+                            <span>MCP / Tool Calling</span>
+                            <span>Dify / Make.ai</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2: RAG, EMBEDDINGS & SEARCH -->
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-blue">
+                        <span class="card-index">SKILL_02</span>
+                        <div class="big-symbol">⌕</div>
+                        <h3>RAG &amp; Search</h3>
+                        <p>Elasticsearch · kNN · BM25</p>
+                    </div>
+                    <div class="flip-back">
+                        <h3>Hybrid Retrieval</h3>
+                        <p>
+                            End-to-end RAG pipelines: chunking, metadata ingestion,
+                            dense vector (kNN) + BM25 hybrid search, filtering,
+                            relevance tuning, reranking, and grounded citations.
+                        </p>
+                        <div class="mini-tags">
+                            <span>Elasticsearch</span>
+                            <span>kNN &amp; BM25</span>
+                            <span>Vertex Embeddings</span>
+                            <span>OpenAI Embeddings</span>
+                            <span>sentence-transformers</span>
+                            <span>Reranking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 3: GCP & DATA ENGINEERING -->
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-pink">
+                        <span class="card-index">SKILL_03</span>
+                        <div class="big-symbol">☁</div>
+                        <h3>GCP &amp; Data Science</h3>
+                        <p>Vertex AI · BigQuery · Cloud Run</p>
+                    </div>
+                    <div class="flip-back">
+                        <h3>Cloud &amp; Python</h3>
+                        <p>
+                            Serverless event-driven architectures on GCP, anomaly detection,
+                            forecasting, IAM &amp; Secret Manager governance, cost optimization,
+                            and strong Python/SQL fundamentals.
+                        </p>
+                        <div class="mini-tags">
+                            <span>Python (6 yrs)</span>
+                            <span>SQL / BigQuery</span>
+                            <span>Cloud Functions</span>
+                            <span>Cloud Run</span>
+                            <span>GCS &amp; Pub/Sub</span>
+                            <span>IAM / Secret Manager</span>
+                            <span>FastAPI / Django</span>
+                            <span>pandas / sklearn</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="portfolio-section">
+        <div class="section-top">
+            <div>
+                <span class="section-label">03 / SELECTED WORKS</span>
+                <h2>My <span class="gradient-text">projects.</span></h2>
+            </div>
+            <a href="{% url 'projects' %}" class="view-all">
+                All projects ↗
+            </a>
+        </div>
+
+        <div class="work-grid">
+
+            <!-- PROJECT 1 -->
+            <div class="work-card work-one">
+                <a href="{% url 'project_detail' 'insights-rag-agent' %}" class="text-decoration-none text-reset">
+                    <div class="work-top">
+                        <span class="work-type">GENAI &amp; AGENTIC AI</span>
+                        <span class="work-arrow">↗</span>
+                    </div>
+                    <div class="work-art">
+                        <img src="{% static 'images/project1.png' %}" alt="NL-to-SQL & Hybrid RAG Agent" class="work-project-image">
+                    </div>
+                    <h3>NL-to-SQL &amp; Hybrid RAG Agent</h3>
+                    <p>Stateful LangGraph agent over BigQuery &amp; Elasticsearch with grounded citations</p>
+                </a>
+                <div class="work-tags">
+                    <span>LangGraph</span>
+                    <span>Vertex AI</span>
+                    <span>Elasticsearch</span>
+                </div>
+                <div class="mt-3">
+                    <a href="https://github.com/ladislavochka/NL-to-SQL-and-Hybrid-RAG-AI-Agent"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="view-all">
+                        GitHub Repo ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- PROJECT 2 -->
+            <div class="work-card work-two">
+                <a href="{% url 'project_detail' 'gcp-anomaly-forecast' %}" class="text-decoration-none text-reset">
+                    <div class="work-top">
+                        <span class="work-type">ML &amp; GCP PLATFORM</span>
+                        <span class="work-arrow">↗</span>
+                    </div>
+                    <div class="work-art">
+                        <img src="{% static 'images/project2.png' %}" alt="GCP Anomaly Detection & Forecasting" class="work-project-image">
+                    </div>
+                    <h3>Serverless Anomaly &amp; Forecasting</h3>
+                    <p>Event-driven GCP pipeline for anomaly detection, forecasting &amp; tenant isolation</p>
+                </a>
+                <div class="work-tags">
+                    <span>Cloud Run</span>
+                    <span>BigQuery</span>
+                    <span>scikit-learn</span>
+                </div>
+                <div class="mt-3">
+                    <a href="https://github.com/ladislavochka/ML-Pipeline-Project"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="view-all">
+                        GitHub Repo ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- PROJECT 3 -->
+            <div class="work-card work-three">
+                <a href="{% url 'project_detail' 'enterprise-dify-mcp' %}" class="text-decoration-none text-reset">
+                    <div class="work-top">
+                        <span class="work-type">AGENTIC WORKFLOWS</span>
+                        <span class="work-arrow">↗</span>
+                    </div>
+                    <div class="work-art">
+                        <img src="{% static 'images/project3.png' %}" alt="Multi-Agent Tool-Calling Hub" class="work-project-image">
+                    </div>
+                    <h3>Multi-Agent Tool-Calling Hub</h3>
+                    <p>
+                        Created production AI assistants using Dify, Make.ai, FastAPI, and MCP tool calling
+                        with RBAC guardrails and automated prompt evaluation.
+                    </p>
+                </a>
+                <div class="work-tags">
+                    <span>MCP</span>
+                    <span>FastAPI</span>
+                    <span>Dify / Make.ai</span>
+                    <span>PostgreSQL</span>
+                </div>
+                <div class="mt-3">
+                    <a href="https://drive.google.com/file/d/1KnlIn0HfGKYUNh5VZszP0bytnFmOhFXm/view?usp=drive_link"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="view-all">
+                        Google Drive ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- PROJECT 4 -->
+            <div class="work-card work-four">
+                <a href="{% url 'project_detail' 'edki-cybersecurity-api' %}" class="text-decoration-none text-reset">
+                    <div class="work-top">
+                        <span class="work-type">GENAI &amp; BACKEND API</span>
+                        <span class="work-arrow">↗</span>
+                    </div>
+                    <div class="work-art">
+                        <img src="{% static 'images/project4.png' %}" alt="EDKI Cybersecurity Exam API" class="work-project-image">
+                    </div>
+                    <h3>EDKI Cybersecurity Exam API</h3>
+                    <p>
+                        Built a FastAPI backend connected to Gemini to generate structured
+                        exam preparation questions and explanations by cybersecurity topic.
+                    </p>
+                </a>
+                <div class="work-tags">
+                    <span>FastAPI</span>
+                    <span>Gemini API</span>
+                    <span>Pydantic</span>
+                    <span>Prompting</span>
+                </div>
+                <div class="mt-3">
+                    <a href="https://github.com/ladislavochka/EDKI-tests"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="view-all">
+                        GitHub Repo ↗
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact-banner">
+        <span class="section-label">04 / GET IN TOUCH</span>
+        <h2>Let's build something<br><span class="gradient-text">reliable together?</span></h2>
+        <p>Available for Kyiv, Lviv, Odesa, Rivne, and Remote roles in Ukraine.</p>
+
+        <a href="https://t.me/ladislavochka" class="neon-button">
+            Contact me ↗
+        </a>
+
+        <div class="contact-glow"></div>
+    </section>
+
+    <div class="portfolio-bottom">
+        <span>VLADYSLAVA.AI</span>
+        <span>ODESA, UKRAINE ✳</span>
+        <span>© {% now "Y" %}</span>
+    </div>
+
+</div>
+{% endblock %}

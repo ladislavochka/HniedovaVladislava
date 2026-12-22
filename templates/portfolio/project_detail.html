@@ -1,0 +1,83 @@
+{% extends 'portfolio/base.html' %}
+{% load static %}
+
+{% block title %}{{ project.title }} | Vladyslava.ai{% endblock %}
+
+{% block content %}
+<div class="portfolio-page">
+    <section class="portfolio-section project-detail-v2">
+
+        <!-- Breadcrumb / Back navigation -->
+        <div class="detail-nav">
+            <a href="{% url 'projects' %}" class="back-pill">
+                <span class="back-arrow">←</span> Back to projects
+            </a>
+            <span class="detail-crumb">PROJECTS / {{ project.category }}</span>
+        </div>
+
+        <!-- Hero Header -->
+        <!-- Hero Header -->
+        <div class="detail-header">
+            <span class="section-label detail-badge">{{ project.category }}</span>
+            <h1 class="detail-title gradient-text">
+                {{ project.title }}
+            </h1>
+        </div>
+
+        <!-- Main 2-column showcase -->
+        <div class="detail-layout">
+
+            <!-- Left: Framed Preview Image -->
+            <div class="detail-media-card">
+                <div class="media-bar">
+                    <div class="terminal-dots">
+                        <i></i><i></i><i></i>
+                    </div>
+                    <span class="media-label">project_preview.png</span>
+                    <span class="media-status">● LIVE</span>
+                </div>
+                <div class="media-frame">
+                    <img src="{% static project.image %}" alt="{{ project.title }}">
+                </div>
+            </div>
+
+            <!-- Right: Info Panel -->
+            <aside class="detail-info-card">
+                <div class="info-block">
+                    <span class="info-eyebrow">01 / OVERVIEW</span>
+                    <h3>About the project</h3>
+                    <p>{{ project.description }}</p>
+                </div>
+
+                <div class="info-divider"></div>
+
+                <div class="info-block">
+                    <span class="info-eyebrow">02 / TECH STACK</span>
+                    <h3>Technologies</h3>
+                    <div class="mini-tags detail-tags">
+                        {% for technology in project.technologies %}
+                            <span>{{ technology }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="info-actions d-flex flex-column gap-2">
+                    {% if project.github_url %}
+                        <a href="{{ project.github_url }}"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-outline-light w-100">
+                            View Code on GitHub ↗
+                        </a>
+                    {% endif %}
+
+                    <a href="{% url 'projects' %}" class="neon-button w-100 text-center">
+                        All projects <span>↗</span>
+                    </a>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+</div>
+{% endblock %}

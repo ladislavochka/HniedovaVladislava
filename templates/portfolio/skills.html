@@ -1,0 +1,191 @@
+{% extends 'portfolio/base.html' %}
+{% load static %}
+
+{% block title %}Skills | Vladyslava.ai{% endblock %}
+
+{% block content %}
+<div class="portfolio-page">
+    <section class="portfolio-section">
+        <div class="section-top">
+            <div>
+                <span class="section-label">01 / MY TOOLKIT</span>
+                <h2>Technical <span class="gradient-text">skills.</span></h2>
+            </div>
+        </div>
+
+        <div class="flip-grid">
+
+            <!-- CARD 1: GENAI & AGENTIC AI -->
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-purple">
+                        <span class="card-index">SKILL_01</span>
+                        <div class="big-symbol">AI</div>
+                        <h3>Generative &amp; Agentic AI</h3>
+                        <p>LangGraph · Gemini · Claude · MCP</p>
+                    </div>
+                    <div class="flip-back">
+                        <h3>Agentic Workflows</h3>
+                        <p>
+                            Stateful LangGraph agents, checkpointing, human-in-the-loop,
+                            conditional routing, prompt optimization, NL-to-SQL, AI evaluation,
+                            and Responsible AI guardrails.
+                        </p>
+                        <div class="mini-tags">
+                            <span>Gemini (Vertex AI)</span>
+                            <span>Claude</span>
+                            <span>OpenAI / Azure</span>
+                            <span>Llama / Mistral</span>
+                            <span>LangGraph</span>
+                            <span>LangChain</span>
+                            <span>CrewAI / AutoGen</span>
+                            <span>Semantic Kernel</span>
+                            <span>MCP / Tool Calling</span>
+                            <span>Dify / Make.ai</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2: RAG, EMBEDDINGS & SEARCH -->
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-blue">
+                        <span class="card-index">SKILL_02</span>
+                        <div class="big-symbol">⌕</div>
+                        <h3>RAG &amp; Search</h3>
+                        <p>Elasticsearch · kNN · BM25</p>
+                    </div>
+                    <div class="flip-back">
+                        <h3>Hybrid Retrieval</h3>
+                        <p>
+                            End-to-end RAG pipelines: chunking, metadata ingestion,
+                            dense vector (kNN) + BM25 hybrid search, filtering,
+                            relevance tuning, reranking, and grounded citations.
+                        </p>
+                        <div class="mini-tags">
+                            <span>Elasticsearch</span>
+                            <span>kNN &amp; BM25</span>
+                            <span>Vertex Embeddings</span>
+                            <span>OpenAI Embeddings</span>
+                            <span>sentence-transformers</span>
+                            <span>Reranking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 3: GCP & DATA ENGINEERING -->
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-pink">
+                        <span class="card-index">SKILL_03</span>
+                        <div class="big-symbol">☁</div>
+                        <h3>GCP &amp; Data Science</h3>
+                        <p>Vertex AI · BigQuery · Cloud Run</p>
+                    </div>
+                    <div class="flip-back">
+                        <h3>Cloud &amp; Python</h3>
+                        <p>
+                            Serverless event-driven architectures on GCP, anomaly detection,
+                            forecasting, IAM &amp; Secret Manager governance, cost optimization,
+                            and strong Python/SQL fundamentals.
+                        </p>
+                        <div class="mini-tags">
+                            <span>Python (6 yrs)</span>
+                            <span>SQL / BigQuery</span>
+                            <span>Cloud Functions</span>
+                            <span>Cloud Run</span>
+                            <span>GCS &amp; Pub/Sub</span>
+                            <span>IAM / Secret Manager</span>
+                            <span>FastAPI / Django</span>
+                            <span>pandas / sklearn</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+            <br>
+            <br>
+
+        <div class="flip-grid">
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-purple">
+                        <span class="card-index">SKILL_01</span>
+                        <div class="big-symbol">AI</div>
+                        <h3>GenAI &amp; Automation</h3>
+                        <p>Dify · Make.ai · Prompting</p>
+                        <span class="flip-hint">HOVER ↗</span>
+                    </div>
+                    <div class="flip-back">
+                        <span class="card-index">01 / AI</span>
+                        <h3>AI Assistants</h3>
+                        <p>
+                            Building structured AI assistants, workflow automation,
+                            prompt design, and output evaluation.
+                        </p>
+                        <div class="mini-tags">
+                            <span>Dify</span>
+                            <span>Make.ai</span>
+                            <span>LLMs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-blue">
+                        <span class="card-index">SKILL_02</span>
+                        <div class="big-symbol">Py</div>
+                        <h3>Data &amp; Backend</h3>
+                        <p>Python · SQL · FastAPI · Django</p>
+                        <span class="flip-hint">HOVER ↗</span>
+                    </div>
+                    <div class="flip-back">
+                        <span class="card-index">02 / DATA</span>
+                        <h3>Analytics &amp; APIs</h3>
+                        <p>
+                            Database analysis, ML prototyping, and scalable REST APIs
+                            with clean validation and ORM layers.
+                        </p>
+                        <div class="mini-tags">
+                            <span>pandas</span>
+                            <span>sklearn</span>
+                            <span>PostgreSQL</span>
+                            <span>FastAPI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front skill-pink">
+                        <span class="card-index">SKILL_03</span>
+                        <div class="big-symbol">⌘</div>
+                        <h3>Cybersecurity</h3>
+                        <p>Specialty 125 · Odesa Poly</p>
+                        <span class="flip-hint">HOVER ↗</span>
+                    </div>
+                    <div class="flip-back">
+                        <span class="card-index">03 / SECURITY</span>
+                        <h3>Data Governance</h3>
+                        <p>
+                            AES-256 encryption, RSA digital signatures, steganography,
+                            access control, and secure data pipelines.
+                        </p>
+                        <div class="mini-tags">
+                            <span>AES-256</span>
+                            <span>RSA</span>
+                            <span>Governance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
